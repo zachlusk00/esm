@@ -1,5 +1,5 @@
 <?php
-#https://www.w3schools.com/php/php_sessions.asp
+    //start session, unset session variables, destroy session, redirect to login page
     session_start();
     session_unset();
     session_destroy();

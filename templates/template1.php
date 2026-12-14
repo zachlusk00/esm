@@ -7,21 +7,23 @@
     <link rel="stylesheet" href="template1.css">
 </head>
 <body>
+    <!--NAV BAR-->
     <div class="nav-bar-container">
-        <h1>Employee Management and Scheduling</h1>
+        <h1>Employee Management and Scheduling</h1><!--Heading-->
         <!--<div class="nav-logo"></div>
         <div class="nav-header">
             <h1>Template1</h1>
         </div>
         <div class="nav-buttons"></div>-->
     </div>
+    <!--CONTAINER-->
     <div class="content-container">
         <div class="form-container">
             <div class="form-container-top">
-                <h2>Template</h2>
+                <h2>Template</h2><!--Form Heading-->
             </div>
             <div class="form-container-content">
-
+                <!--Form-->
                 <form id="loginForm" method="POST">
                     <label for="email">Email</label><br>
                     <input id="email" name="email" type="text" max_length="100"><br>
@@ -32,11 +34,13 @@
                 
 
             </div>
+            <!--Form Button-->
             <div class="form-container-bottom">
                 <button type="submit" form="loginForm">Submit</button>
             </div>
         </div>
     </div>
+    <!--Footer-->
     <div class="footer-container"></div>
 </body>
 </html>

@@ -1,3 +1,4 @@
+/*BODY CSS*/
 body {
     padding: 0%;
     margin: 0%;
@@ -12,6 +13,7 @@ body {
     display: flex;
     flex-direction: row;
 }*/
+/*NAV BAR CSS*/
 .nav-logo {
     width: 30%;
     height: 7vh;
@@ -33,7 +35,6 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 1px solid green;
 }
 #navForm {
     text-align: center;
@@ -59,7 +60,7 @@ body {
     color: white;
 }
 
-
+/*DASHBOARD CSS*/
 .dashboard_container{
     display: flex;
     height: 100vh;
@@ -167,11 +168,17 @@ body {
 .dashboard_announcement {
     height: 50%;
     width: 100%;
-    border: 1px solid purple;
+    border-bottom: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 20px;
+    color: white;
 }
 
 
-
+/*MAIN CONTAINER AND FORM CSS FOR ALL WEBPAGES*/
 .content-container {
     width: 100%;
     height: 94vh;
@@ -278,6 +285,7 @@ td {
     color: white;
     font-size: 18px;
 }
+/*LINK CSS*/
 a {
     margin-top: 10px;
     color: white;
@@ -329,6 +337,7 @@ textarea {
     color: white;
     font-size: 16px;
 }
+/*BUTTON CSS*/
 button {
     background-color: rgb(54, 165, 100);
     color: white;
@@ -363,7 +372,7 @@ button:active {
 #disabled-btn:active {
     background-color: rgb(192, 75, 75);
 }
-
+/*FOOTER CSS*/
 .footer-container {
     border-top: 1px solid black;
     width: 100%;
